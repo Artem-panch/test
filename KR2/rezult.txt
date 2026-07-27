@@ -1,0 +1,8 @@
+
+Apartments that match condition:
+
+Street: Shevchenka
+House: 15
+Flat: 20
+Owner: Panchenko
+Direction: North
