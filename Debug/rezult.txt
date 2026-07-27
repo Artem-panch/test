@@ -1,0 +1,14 @@
+
+Apartments that match condition:
+
+Street: 
+House: -858993460
+Flat: -858993460
+Owner: 
+Direction: 
+
+Street: 
+House: -858993460
+Flat: -858993460
+Owner: 
+Direction: 
